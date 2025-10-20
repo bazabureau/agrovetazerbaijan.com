@@ -22,6 +22,7 @@ DEBUG = os.getenv("DJANGO_DEBUG", "true").lower() == "true"
 ALLOWED_HOSTS = [host for host in os.getenv("DJANGO_ALLOWED_HOSTS", "").split(",") if host] or [
     "localhost",
     "127.0.0.1",
+    "0.0.0.0",
 ]
 
 
